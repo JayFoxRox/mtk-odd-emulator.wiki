@@ -1,0 +1,1 @@
+* [Some notes about SDG605B firmware on xboxhacker.net](https://web.archive.org/web/20070301025042/http://www.xboxhacker.net/index.php?topic=76.680#msg2122)
