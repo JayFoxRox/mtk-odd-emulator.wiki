@@ -1,2 +1,3 @@
-* [Partial pseudocode and analysis of SDG605B x010 firmware](https://gist.github.com/JayFoxRox/6b2adee2ea3c5ebd164d8f6e4c4c5a8a)
-* [Some notes about SDG605B firmware on xboxhacker.net](https://web.archive.org/web/20070301025042/http://www.xboxhacker.net/index.php?topic=76.680#msg2122)
+* [Partial pseudocode and analysis of SDG605B x010 firmware](https://gist.github.com/JayFoxRox/6b2adee2ea3c5ebd164d8f6e4c4c5a8a).
+* [Some notes about SDG605B firmware on xboxhacker.net](https://web.archive.org/web/20070301025042/http://www.xboxhacker.net/index.php?topic=76.680#msg2122).
+* Contact JayFoxRox via http://jannikvogel.de/ (Can possibly provide some information or resources which aren't easy to share: Ghidra database or similar).
